@@ -1,5 +1,4 @@
 [← Terug naar hoofdpagina](../README.md)
-
 # Overzicht van Design Requirements
 > ❌ niet voldaan || ⚠️ gedeeltelijk voldaan || ✅ voldaan ||
 
