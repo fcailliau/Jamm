@@ -1,6 +1,8 @@
 [← Terug naar hoofdpagina](../README.md)
 # Methodologie
 <img src="../img/methodologie.png" width="100%">
+prototypes:
+<img src="../img/methodologie_fotos.png" width="100%">
 Het ontwerpproces van Jamm volgt een gebruiksgerichte aanpak, gebaseerd op het Triple Diamond-model. Binnen semester 1 ligt de focus op de discover- en define-fase. Hierbij wordt onderzocht hoe technologie kan bijdragen aan sociale verbinding door middel van laagdrempelige muzikale interactie. De inzichten uit deze fasen vormen de basis voor de verdere ontwikkeling van de muziekinstallatie.
 
 ## Discovery-fase (SEM1)
