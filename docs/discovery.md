@@ -21,7 +21,7 @@ Binnen het benchmarkonderzoek werden tien bestaande producten en toepassingen ge
 
 Bij de selectie werd rekening gehouden met de relevantie voor het project en de mogelijkheid om samen muziek te creëren, muzikale bijdragen te delen of muzikale samenwerking toegankelijker te maken. Door deze vergelijking konden sterke en zwakke punten van bestaande oplossingen worden geïdentificeerd en mogelijke ontwerpkansen worden ontdekt.
 
-Het onderzoek werd uitgevoerd volgens dit benchmarkprotocol. De volledige vergelijking is terug te vinden in het onderzoeksrapport.
+Het onderzoek werd uitgevoerd volgens dit benchmarkprotocol. De volledige vergelijking is terug te vinden in het [onderzoeksrapport](../reports%20and%20protocols/Onderzoeksrapport.pdf).
 
 ## Resultaten
 ### Interviews
