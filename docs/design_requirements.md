@@ -2,13 +2,13 @@
 # Overzicht van Design Requirements
 > ❌ niet voldaan || ⚠️ gedeeltelijk voldaan || ✅ voldaan ||
 
-**⭐ Key Succes Criteria**
-|ID|Criterium|Source|Status|
+**Functionaliteit & Ondersteuning**
+|ID|Design Requirement|Source|Status|
 |:---|:---|:---|:---:|
 |1.1|Zowel beginners als ervaren muzikanten moeten op hun eigen niveau kunnen deelnemen.|[Discovery](discovery.md)|⚠️|
 |1.2|Het product moet voldoende vrijheid bieden om verschillende geluiden te kiezen en te combineren.|[Discovery](discovery.md)|⚠️|
 
-**Functies**
+**Interactie & Bediening**
 |ID|Design Requirement|Source|Status|
 |:---|:---|:---|:---:|
 |2.1|Het product moet eenvoudig en intuïtief te bedienen zijn, zonder dat muzikale voorkennis vereist is.|[Discovery](discovery.md)|⚠️|
